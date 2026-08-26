@@ -25,6 +25,18 @@ cd yield-weave
 ./yield-weave.py 25 temp
 ```
 
+## How it works
+
+Converts a numeric value across three unit families: temperature (Celsius/Fahrenheit/Kelvin), length (mm/cm/m/km/in/ft/yd/mi) and mass (mg/g/kg/t/oz/lb). All conversions use exact formulas.
+
+## Options
+
+- `value` - numeric value to convert
+- `temp` - convert between celsius, fahrenheit, kelvin
+- `length` - convert between metric and imperial units
+- `mass` - convert between metric and imperial weights
+- `-h, --help` - show usage
+
 ## Example
 
 ```bash
